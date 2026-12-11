@@ -38,6 +38,7 @@ LABEL org.opencontainers.image.source="https://github.com/Sandeep-Hipparagi/agen
       org.opencontainers.image.description="Unified reproducible benchmark harness for agentic AI: token compression, provenance, routing, and policy leaderboards with CI-enforced drift checks" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.title="Agent Benchmark Suite" \
+      org.opencontainers.image.url="https://github.com/Sandeep-Hipparagi/agent-benchmark-suite" \
       org.opencontainers.image.version="0.1.0"
 
 ENTRYPOINT ["agent-bench"]
